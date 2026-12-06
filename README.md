@@ -1,8 +1,8 @@
 # Hi, I'm Rohini Bhaje!
 
-### Aspiring Data Analyst | Python | SQL | Power BI | Excel
+### Data Analyst | AI Workflow Builder | Python | SQL | Power BI | Excel
 
-MCA graduate passionate about data analytics, business intelligence, and transforming raw data into meaningful business insights.I enjoy working with data, building interactive dashboards, performing exploratory data analysis, and solving business problems through analytical thinking.
+MCA graduate passionate about data analytics, business intelligence, and transforming raw data into meaningful business insights. I enjoy working with data, building interactive dashboards, performing exploratory data analysis, and solving business problems through analytical thinking and AI automation.
 
 ---
 
@@ -13,6 +13,7 @@ MCA graduate passionate about data analytics, business intelligence, and transfo
 - Working with Python, SQL, Excel, and Power BI
 - Interested in dashboard development and KPI reporting
 - Familiar with data cleaning, exploratory data analysis, and data visualization
+- Building AI automation workflows using n8n, OpenAI, and RAG
 - Continuously learning new technologies and analytical tools
 
 ---
@@ -20,14 +21,15 @@ MCA graduate passionate about data analytics, business intelligence, and transfo
 ## Technical Skills
 
 | Category | Skills |
-|---|---|
+| --- | --- |
 | Programming | Python, SQL |
-| Data Analytics | Data Cleaning, EDA, Data Validation |
-| Business Intelligence | Power BI, DAX, Power Query |
-| Microsoft Excel | Pivot Tables, VLOOKUP, Charts |
+| Data Analytics | Data Cleaning, EDA, Data Validation, MIS Reporting |
+| Business Intelligence | Power BI, DAX, Power Query, Data Modeling, KPI Reporting |
+| Microsoft Excel | Pivot Tables, XLOOKUP, VLOOKUP, Charts |
 | Python Libraries | Pandas, NumPy, Matplotlib, Seaborn |
-| Database Concepts | Joins, Subqueries, Aggregate Functions, Primary Key, Foreign Key |
-| Tools | Git, GitHub |
+| Database Concepts | Joins, CTEs, Subqueries, Window Functions, Aggregations, Primary Key, Foreign Key |
+| AI & Automation | n8n, OpenAI GPT-4.1, Pinecone Vector Database, RAG, AI Agents, Gmail API, Prompt Engineering |
+| Tools | Git, GitHub, Google Sheets |
 
 ---
 
@@ -35,7 +37,7 @@ MCA graduate passionate about data analytics, business intelligence, and transfo
 
 ### 1. AeroPulse Airline Analytics
 
-**Tech Stack:** Python, Pandas, Numpy, Matplotlib, Seaborn
+**Tech Stack:** Python, Pandas, NumPy, Matplotlib, Seaborn
 
 - Analyzed real flight-level operational data to evaluate delays, cancellations, diversions, carrier performance, airport reliability, and route performance.
 - Built a Python/Pandas data pipeline covering data-quality assessment, data cleaning, transformation, feature engineering, and exploratory data analysis.
@@ -65,14 +67,28 @@ MCA graduate passionate about data analytics, business intelligence, and transfo
 - Analyzed logistics, fleet, revenue, fuel, maintenance, delivery, and operational efficiency metrics.
 - Identified trends, bottlenecks, cost drivers, and improvement opportunities using interactive visualizations.
 
+### 5. Rohini AI Insights – Customer Support Email Agent
+
+**Tech Stack:** n8n, OpenAI GPT-4.1, Pinecone, Gmail API, RAG
+
+- Engineered an automated AI Agent in n8n that reads incoming Gmail support emails and generates accurate replies for courses, fees, duration, and refund queries.
+- Implemented RAG with Pinecone Vector Database and strict System Prompt guardrails to prevent hallucinations and escalate unknown queries to support@rohiniinsights.com.
+
+### 6. Google Sheets – n8n Reporting Agent
+
+**Tech Stack:** n8n, OpenAI, Google Sheets API, Automation
+
+- Built an AI reporting agent that reads data from Google Sheets, analyzes it, and generates automated summary reports.
+- Automated manual reporting work using n8n workflows, reducing repetitive MIS reporting effort.
+
 ---
 
 ## Education
 
-**Master of Computer Applications (MCA)**  
-TGPCT, Nagpur | 2026
+**Master of Computer Applications (MCA)**
+TGPCET, Nagpur | 2026
 
-**Bachelor of Science in Computer Science**  
+**Bachelor of Science in Computer Science**
 J.M. Patel College, Bhandara | 2024
 
 ---
@@ -94,9 +110,9 @@ J.M. Patel College, Bhandara | 2024
 ## Connect With Me
 
 - Email: [bhajerohini@gmail.com](mailto:bhajerohini@gmail.com)
-- Linkedin: [Rohini Bhaje](https://www.linkedin.com/in/rohini-bhaje-ba5371295)
+- LinkedIn: [Rohini Bhaje](https://www.linkedin.com/in/rohini-bhaje-ba5371295/)
 - GitHub: [Rohinibhaje69-cloud](https://github.com/Rohinibhaje69-cloud)
-- Nagpur, Maharashtra, India
+- Bhandara, Maharashtra, India
 
 ---
 
